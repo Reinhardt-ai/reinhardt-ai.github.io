@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="张潇晗（Xiaohan Zhang）的个人主页与联系方式。">
+  <meta name="theme-color" content="#f4f2ed">
+  <title>Xiaohan Zhang｜个人主页</title>
+  <style>
+    :root {
+      --paper: #f4f2ed;
+      --ink: #172334;
+      --muted: #68717c;
+      --line: rgba(23, 35, 52, .15);
+      --accent: #315f87;
+      --white: #fffefa;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 82% 14%, rgba(49,95,135,.09), transparent 25rem),
+        var(--paper);
+      color: var(--ink);
+      font-family: Inter, "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+    }
+    .page {
+      width: min(1120px, calc(100% - 48px));
+      min-height: 100vh;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 30px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 12px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .mark { font-weight: 700; }
+    .nav { color: var(--muted); letter-spacing: .08em; }
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(250px, .8fr);
+      align-items: center;
+      gap: 8vw;
+      padding: 12vh 0 14vh;
+    }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 1px;
+      background: currentColor;
+    }
+    h1 {
+      margin: 28px 0 12px;
+      font-size: clamp(48px, 7vw, 88px);
+      line-height: 1.05;
+      letter-spacing: -.055em;
+      font-weight: 650;
+    }
+    .cn-name {
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(18px, 2.2vw, 24px);
+      letter-spacing: .12em;
+    }
+    .intro {
+      max-width: 490px;
+      margin: 34px 0 0;
+      color: #586270;
+      font-size: 15px;
+      line-height: 2;
+    }
+    .contact-card {
+      position: relative;
+      padding: 30px;
+      background: rgba(255,254,250,.78);
+      border: 1px solid rgba(23,35,52,.1);
+      box-shadow: 0 22px 70px rgba(30,45,60,.07);
+    }
+    .contact-card::before {
+      content: "";
+      position: absolute;
+      top: -1px;
+      left: 30px;
+      width: 48px;
+      height: 3px;
+      background: var(--accent);
+    }
+    .card-label {
+      margin: 0 0 30px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .contact-title {
+      margin: 0 0 10px;
+      font-size: 24px;
+      font-weight: 600;
+    }
+    .contact-hint {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    .email {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--accent);
+      font-size: 14px;
+      line-height: 1.8;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      border-bottom: 1px solid rgba(49,95,135,.35);
+      padding-bottom: 5px;
+    }
+    .email:hover { border-color: var(--accent); }
+    .email svg { flex: 0 0 auto; }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0 28px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .08em;
+    }
+    @media (max-width: 720px) {
+      .page { width: min(100% - 36px, 560px); }
+      header { padding: 22px 0; }
+      main {
+        grid-template-columns: 1fr;
+        gap: 52px;
+        padding: 12vh 0 10vh;
+      }
+      .contact-card { padding: 26px; }
+      footer { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="mark">XZ<span style="color:#315f87">.</span></div>
+      <div class="nav">PERSONAL HOMEPAGE</div>
+    </header>
+
+    <main>
+      <section aria-labelledby="name">
+        <div class="eyebrow">Welcome</div>
+        <h1 id="name">Xiaohan<br>Zhang<span style="color:#315f87">.</span></h1>
+        <p class="cn-name">张潇晗</p>
+        <p class="intro">你好，欢迎来到我的个人主页。<br>这里是我的个人信息与联系方式。</p>
+      </section>
+
+      <aside class="contact-card" aria-label="联系方式">
+        <p class="card-label">Get in touch</p>
+        <h2 class="contact-title">联系我</h2>
+        <p class="contact-hint">如需联系或交流，欢迎通过电子邮件与我联系。</p>
+        <a class="email" href="mailto:2023315112@stu.hit.edu.cn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/>
+            <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          2023315112@stu.hit.edu.cn
+        </a>
+      </aside>
+    </main>
+
+    <footer>
+      <span>张潇晗 · Xiaohan Zhang</span>
+      <span>© 2026 PERSONAL HOMEPAGE</span>
+    </footer>
+  </div>
+</body>
+</html>
